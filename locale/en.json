@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obsidian conversation export",
+    "description": "Click Obsidian in the session header, set the Markdown folder and choose Save and export session. Each turn includes the conversation, timestamp, file references and an Obsidian link. Choose whether to include tool summaries, model retries and duration. For edited notes, choose to keep exporting over the note or preserve it and create a separate note. Automatic export is off by default. Enabling it covers all top-level sessions. Turning it off keeps existing notes. The plugin reads local session records and writes Markdown without extra model requests or uploads. Check the text and local paths before sharing."
+  }
+}

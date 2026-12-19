@@ -1,0 +1,21 @@
+{
+  "name": "dsh-obsidian-exporter",
+  "version": "1.3.2",
+  "description": "将 DeepSeek Harness 会话手动或自动导出为 Markdown，支持 Obsidian 跨笔记轮次链接、时间和文件地址。",
+  "keywords": ["dsh", "deepseek-harness", "obsidian", "markdown", "conversation-export"],
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "exporter.js", "timeline.js", "files.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "scripts": {"test": "node --test"},
+  "dsh": {
+    "bundle": {"patch": "./cordis.patch.yml"},
+    "client": {"platform": "web", "inject": ["@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-ui-chat", "@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-theme"]}
+  }
+}
